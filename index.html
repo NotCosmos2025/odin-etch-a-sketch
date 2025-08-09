@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="title">
+            Etch A Sketch
+        </div>
+        
+        <div class="board-container">
+        </div>
+
+    </div>
+    
+    <div class="board-controls-container">
+        <div class="board-size-container">
+            <div class="board-size-header">Board</div>
+            <div class="board-size-controls">
+                <input type="range" id="board-size-range" min="8" max="100" value="16">
+                <label for="size" class="board-size-label">16 x 16</label>
+            </div>
+        </div>
+
+        <div class="brush-controls-container">
+            <div class="brush-controls-header">brush</div>
+            <div class="brush-controls">
+                <input type="color" class="color-picker">
+                <div class="eraser-container">
+                    <label for="eraser">erase</label>
+                    <input type="checkbox" name="eraser" id="eraser-checkbox" checked="unchecked">
+                    <button class="clear-all-btn">clear all</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid-controls-container">
+            <label for="toggle-grid-lines">toggle grid lines</label>
+            <input type="checkbox" checked class="toggle-grid-lines-checkbox">
+        </div>
+    </div>
+
+    
+</body>
+</html>
